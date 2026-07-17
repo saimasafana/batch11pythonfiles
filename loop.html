@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+let arr=[1,2,3,4,5];
+let arr1=[];
+//Using Constructor
+// document.write(numbers);
+//accessing elements
+
+// document.write(numbers[3]);
+
+//updating element
+// numbers[2]=7;
+// document.write(numbers);
+
+
+
+
+
+//array length
+
+// document.write("length is:" + numbers.length);
+
+
+// for(let i=0;i<numbers.length;i++)
+// {
+//     document.write(numbers[i]+"<br>");
+// }
+
+// for(let j of numbers)
+// {
+//     document.write(j+"<br>");
+// }
+
+//methods
+//push--add at end
+let numbers=new Array(1,2,3,4,5);
+numbers.push(6);
+document.write(numbers +"<br>");
+//unshift-add first
+numbers.unshift(9);
+
+document.write(numbers+"<br>");
+
+//delete elements from array
+//pop()-remove last element
+numbers.pop();
+document.write(numbers+"<br>");
+//shift()--remove first element
+numbers.shift();
+document.write(numbers+"<br>");
+numbers.splice(2,2);
+document.write(numbers+"<br>");
+let idx=numbers.indexOf(5);
+document.write(idx+"<br>");
+let cart=["mobile","laptop","mouse"];
+cart=cart.filter(item=>item !=="laptop");
+document.write(cart);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        </script>
+</body>
+</html>

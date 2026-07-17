@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>shopping cart</title>
+    <link rel="stylesheet" href="shopping_cart.css">
+</head>
+<body>
+    <div  class="container">
+
+<h2>shopping cart</h2>
+<select id="product">
+<option value="" data-price="0">Select Products</option>
+<option value="Laptop" data-price="50000">Laptop-50000</option>
+<option value="Mobile" data-price="20000">Mobile-20000</option>
+
+<option value="Tablet" data-price="30000">Tablet-30000</option>
+</select>
+<input type="number" id="qty" placeholder="Quantity">
+<button id="addbtn">Add To Cart</button>
+
+
+<table>
+    <thead>
+    <tr>
+    <th>Product</th>
+    <th>Price</th>
+    <th>Quantity</th>
+    <th>Total</th>
+
+
+    </tr>
+    </thead>
+
+    <tbody id="cartbody">
+        
+    
+    </tbody>
+    
+
+
+</table>
+<h3 id="grandtotal">Grand TotaL:0</h3>
+<script src="shopping_cart.js"></script>
+
+
+
+
+
+
+
+        </div>
+
+
+
+        
+        
+</body>
+</html>

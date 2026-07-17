@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>welcome</h1>
+    <script>
+
+
+
+let age=15;
+
+try{
+    
+    if(age<18)
+{
+    throw new Error("not eligible")
+}
+console.log("eligible");
+
+}
+
+catch(error)
+{
+    console.log(error.message);
+}
+finally
+{
+    console.log("program ended");
+}
+
+
+fetch("https://safana.com/users")
+.then((respose)=>
+{
+    return response.json();
+})
+.catch(error)
+{
+    console
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        </script>
+</body>
+</html>

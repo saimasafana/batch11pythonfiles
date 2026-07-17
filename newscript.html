@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+     
+    
+     
+     let num=parseInt(prompt("enter a number"));
+     let original=num;
+     let reverse=0;
+     while(num>0)
+     {
+        let reminder=num%10;
+        reverse=reverse*10+reminder;
+        num=parseInt(num/10);
+     }
+
+     if(original===reverse)
+     {
+        document.write("it is pallindrome")
+     }
+     else{
+        document.write("it is not pallindrome")
+     }
+    
+    
+    </script>
+</body>
+</html>

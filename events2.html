@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+ <!-- <label>Name:</label> -->
+ <!-- <input type="text" id="name" onchange="showName()"> -->
+<p id="result"></p>
+
+<select id="color" onchange="showColor()">
+    <option value="red">Red</option>
+    <option value="blue" >blue</option>
+    <option value="green">green</option>
+</select>
+<h2 id="text"> hello javscript</h2>
+    <script>
+
+// function showName()
+// {
+//     let username=document.getElementById("name").value;
+//     document.getElementById("result").innerText=username;
+// }
+function showColor(){
+    let color=document.getElementById("color").value;
+    document.getElementById("text").style.color=color;
+
+}
+
+
+    </script>
+</body>
+</html>

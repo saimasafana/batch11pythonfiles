@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    let employee={id:101,name:"harsha",department:"IT",salary:50000};
+    // console.log(employee);
+ document.write(JSON.stringify(employee)+"<br>");
+ //access properties--1.dot notation
+ document.write(JSON.stringify(employee.name)+"<br>");
+ document.write(JSON.stringify(employee.department)+"<br>");
+
+ //2.bracket notation
+  document.write(JSON.stringify(employee["id"])+"<br>");
+  //add new property
+ employee.age=32;
+  document.write(JSON.stringify(employee)+"<br>");
+
+//update property
+
+employee.department="electronics";
+ document.write(JSON.stringify(employee)+"<br>");
+
+ //delete property
+
+ delete employee.department;
+  document.write(JSON.stringify(employee)+"<br>");
+
+
+
+// let student={name:"liya",
+//              display:function()
+//              {
+//                 document.write(this.name);
+//              }
+
+// };
+// student.display();
+
+
+let student1={name:"rahul",english:90,maths:80,science:85};
+let total=student1.english+student1.maths+student1.science
+
+
+
+
+ document.write(JSON.stringify("Total:"+total)+"<br>");
+
+// for(let key in student1)
+// {
+//      console.log(key,student1[key]);
+
+// }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </script>
+</body>
+</html>

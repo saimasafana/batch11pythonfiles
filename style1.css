@@ -1,0 +1,67 @@
+
+
+.box1{
+    width:150px;
+    height:150px;
+    background-color: yellow;
+    
+    transform: translate(50px,20px);
+    transform: rotate(45deg);
+    transform: scale(1.5);
+    transform: skew(20deg);
+}
+.box2{
+    width:150px;
+    height:150px;
+    background-color: blue;
+    position: absolute;
+    top:80px;
+    left: 80px;
+    z-index: 2;
+}
+.box{
+    display: flex;
+    align-items: center;
+    width:200px;
+    height:100px;
+    background-color: blueviolet;
+    opacity:0.5;
+    cursor:wait;
+    justify-content:space-around;
+}
+
+
+.btn{
+    background-color: blue;
+    color: aliceblue;
+    padding: 20px;
+    border: none;
+    transition: 5s;
+
+}
+.btn:hover{
+    background-color: red;
+    color: black;
+
+}
+.input{
+    padding: 10px;
+    border:2px solid gray;
+
+
+}
+.input:active{
+    background-color: blue;
+    outline: none;
+}
+li:nth-child(even){
+    color:red;
+}
+
+
+
+
+
+
+
+

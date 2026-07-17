@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+// let prices=[10,50,60];
+// prices.forEach(price=>{
+//     document.write(price*10/100);
+// })
+
+// let fruit1=["banana","grapes","papaya"]
+// fruit1.forEach(num=>{
+//     document.write(num+"<br>");
+// })
+
+
+// 
+// document.write(numbers);
+// let students=[{name:"anu",mark:80},{name:"riya",mark:65},{name:"surya",mark:78}];
+// let names=students.map(student=>
+//     {
+//         return {
+//             student_name:student.name,
+//             student_mark:student.mark
+//     };
+// }
+// );
+// console.log(names);
+
+
+// let numbers=[1,2,3,4];
+// let result=numbers.map((number,index)=>{
+//     return index + ":"  +number;
+// });
+// document.write(result+"<br>");
+
+// let products=[{name:"laptop",price:50000},{name:"mobile",price:76000},{name:"watch",price:9000},
+//     {name:"headphone",price:200}
+// ]
+// let result=products.filter(product=>product.price>10000)
+// .map(product=>product.name);
+
+// document.write(result);
+
+
+let numbers=[5,20,15,30];
+// let total=numbers.reduce((sum,num)=>{
+let max=numbers.reduce((largest,num)=>
+{
+    if(num>largest)
+{
+    return num;
+}
+return largest;
+},0);
+document.write(max);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </script>
+</body>
+</html>
